@@ -80,7 +80,7 @@ raw → limpieza → corrección de tipos → tratamiento de nulos → detecció
 
 ### 2️⃣ Precio vs Unidades Vendidas
 
-![Precio vs Unidades](reports/figures/price_vs_units.png)
+![Precio vs Unidades](reports/figures/price_vs_units_sold.png)
 
 ---
 
