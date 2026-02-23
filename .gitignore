@@ -1,0 +1,19 @@
+# Entorno virtual
+.venv/
+venv/
+evolve_env/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Datos procesados
+data/processed/
+
